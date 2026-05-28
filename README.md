@@ -21,11 +21,12 @@ I am a passionate Android Developer focused on writing clean, maintainable, and 
 ---
 
 ### 🛠️ Tech Stack & Tools
-- **Languages:** Kotlin
-- **Android Dev:** Jetpack Compose, Android SDK, ViewModels, LiveData, Coroutines & Flow
-- **Data & Storage:** Room Database, SQLite, Shared Preferences
-- **Architecture:** MVVM, Repository Pattern, Clean Architecture
-- **Tools:** Git & GitHub, Android Studio, Gradle
+<p align="left">
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" />
+  <img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" />
+  <img src="https://img.shields.io/badge/Room-00ACC1?style=for-the-badge&logo=android&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
 
 ---
 
