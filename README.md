@@ -32,9 +32,10 @@ I am a passionate Android Developer focused on writing clean, maintainable, and 
 
 ### 📊 My GitHub Stats
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=HHussainiafDev&show_icons=true&theme=radical" alt="GitHub Stats" />
+  <img src="https://github-readme-stats-kappa-one.vercel.app/api?username=HHussainiafDev&show_icons=true&theme=radical" alt="GitHub Stats" />
   <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HHussainiafDev&layout=compact&theme=radical" alt="Top Languages" />
+  <img src="https://github-readme-stats-kappa-one.vercel.app/api/top-langs/?username=HHussainiafDev&layout=compact&theme=radical" alt="Top Languages" />
 </div>
+
 
 ---
