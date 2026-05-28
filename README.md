@@ -21,7 +21,7 @@ I am a passionate Android Developer focused on writing clean, maintainable, and 
 ---
 
 ### 🛠️ Tech Stack & Tools
-- **Languages:** Kotlin, Java
+- **Languages:** Kotlin
 - **Android Dev:** Jetpack Compose, Android SDK, ViewModels, LiveData, Coroutines & Flow
 - **Data & Storage:** Room Database, SQLite, Shared Preferences
 - **Architecture:** MVVM, Repository Pattern, Clean Architecture
