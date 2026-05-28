@@ -29,12 +29,12 @@ I am a passionate Android Developer focused on writing clean, maintainable, and 
 
 ---
 
-### 📊 My GitHub Stats
-Here is a dynamic showcase of my coding activity and preferences:
 
+### 📊 My GitHub Stats
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=HHussainiafDev&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="Hayat's GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HHussainiafDev&layout=compact&theme=radical&langs_count=6" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=HHussainiafDev&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+  <br><br>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=HHussainiafDev&layout=compact&theme=radical&langs_count=6" alt="Top Languages" />
 </p>
 
 ---
